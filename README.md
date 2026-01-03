@@ -33,7 +33,7 @@ The frontend expects a .NET backend API running on `http://localhost:5264` with 
 | --------------------------------- | ------ | ---------------- |
 | `/simple-get`                     | GET    | Basic CORS       |
 | `/preflighted-post-no-cors`       | POST   | None             |
-| `/preflighted-post-with-cors`     | POST   | Allow All        |
+| `/preflighted-post-with-cors`     | POST   | Allow POST       |
 | `/credentialed-post-with-no-cors` | POST   | None             |
 | `/credentialed-post-with-cors`    | POST   | AllowCredentials |
 | `/preflighted-cached`             | POST   | With Max-Age     |
